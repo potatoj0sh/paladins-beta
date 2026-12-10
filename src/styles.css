@@ -2456,9 +2456,9 @@ article.news-card.featured .title-wrapper h3 {
 .section-champions .champions.desktop .champion-card .header .champion-meta h2 {
   font-size: 2.4rem;
   line-height: 2.8rem;
-  /*text-shadow: 2px 2px 0 rgba(0, 0, 0, .5);*/
   text-transform: uppercase;
   margin: 0 0 0.5rem;
+  margin-left: 12px;
   font-style: italic;
   font-family: Oswald, sans-serif;
   color: #48a3ac;
