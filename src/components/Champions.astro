@@ -3,14 +3,23 @@
     <section class="champions desktop">
         <div class="background-video background">
             <video
-                class="champion-video"
+                class="champion-video is-active"
+                data-champ="2205"
                 autoplay=""
                 loop=""
                 muted=""
+                playsinline=""
                 poster="/img/androxus-fallback.png"
             >
                 <source src="/video/androxus-classic.webm" type="video/webm" />
             </video>
+            <video
+                class="champion-video"
+                autoplay=""
+                loop=""
+                muted=""
+                playsinline=""
+            ></video>
         </div>
 
         <div class="center-wrapper">
@@ -3988,7 +3997,7 @@
                             </div>
                             <div
                                 class="swiper-slide champion"
-                                data-swiper-slide-index="1"
+                            data-swiper-slide-index="1"
                             >
                                 <div class="champion-card">
                                     <div class="header">
@@ -8706,7 +8715,10 @@
     const $$ = (sel: any, ctx = document) =>
         Array.from(ctx.querySelectorAll(sel));
 
-    const video = $(".champion-video");
+    const videos = $$(".champion-video") as HTMLVideoElement[];
+    let activeVideo = videos[0];
+    let inactiveVideo = videos[1] || videos[0];
+    let videoToken = 0;
     const items = $$("#champions-select a[data-name]");
     const abilityTitle = $("#title");
     const abilityDescription = $("#description");
@@ -8756,35 +8768,46 @@
         if (abilityDescription) abilityDescription.textContent = description;
     };
 
-    const show = (a: any) => {
-        const name = a.getAttribute("data-name");
-        const webm = a.getAttribute("data-webm") || "";
-        const mp4 = a.getAttribute("data-mp4") || "";
-        const poster = a.getAttribute("data-fallback") || "";
-        video.classList.add("is-hidden");
-        window.setTimeout(() => {
-            video.innerHTML = "";
+    const loadChampionVideo = (
+        el: HTMLVideoElement,
+        webm: string,
+        mp4: string,
+        poster: string,
+    ) =>
+        new Promise<void>((resolve) => {
+            el.innerHTML = "";
             if (webm)
-                video.appendChild(
+                el.appendChild(
                     Object.assign(document.createElement("source"), {
                         src: webm,
                         type: "video/webm",
                     }),
                 );
             if (mp4)
-                video.appendChild(
+                el.appendChild(
                     Object.assign(document.createElement("source"), {
                         src: mp4,
                         type: "video/mp4",
                     }),
                 );
-            if (poster) video.setAttribute("poster", poster);
-            video.load();
-            const attempt = video.play();
-            if (attempt && typeof attempt.catch === "function")
-                attempt.catch(() => {});
-        }, 180);
-        window.setTimeout(() => video.classList.remove("is-hidden"), 360);
+            if (poster) el.setAttribute("poster", poster);
+            else el.removeAttribute("poster");
+            el.load();
+            if (el.readyState >= 2) {
+                resolve();
+                return;
+            }
+            const done = () => resolve();
+            el.addEventListener("loadeddata", done, { once: true });
+            el.addEventListener("error", done, { once: true });
+        });
+
+    const show = async (a: any) => {
+        const name = a.getAttribute("data-name");
+        const webm = a.getAttribute("data-webm") || "";
+        const mp4 = a.getAttribute("data-mp4") || "";
+        const poster = a.getAttribute("data-fallback") || "";
+        const token = ++videoToken;
 
         items.forEach((item) => item.classList.toggle("selected", item === a));
         $$(".champion-info-container").forEach((info) => {
@@ -8795,6 +8818,31 @@
         });
 
         syncAbilityDetails();
+
+        if (!activeVideo || activeVideo.dataset.champ === name) return;
+        if (!inactiveVideo || inactiveVideo === activeVideo) return;
+
+        await loadChampionVideo(inactiveVideo, webm, mp4, poster);
+        if (token !== videoToken) return;
+
+        inactiveVideo.dataset.champ = name;
+        const attempt = inactiveVideo.play();
+        if (attempt && typeof attempt.catch === "function")
+            attempt.catch(() => {});
+
+        inactiveVideo.classList.add("is-active");
+        activeVideo.classList.remove("is-active");
+
+        const previousVideo = activeVideo;
+        activeVideo = inactiveVideo;
+        inactiveVideo = previousVideo;
+
+        window.setTimeout(() => {
+            if (previousVideo === activeVideo) return;
+            previousVideo.pause();
+            previousVideo.innerHTML = "";
+            previousVideo.load();
+        }, 450);
     };
 
     items.forEach((a) =>
