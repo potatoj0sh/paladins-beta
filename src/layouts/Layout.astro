@@ -1,0 +1,117 @@
+---
+import "../styles.css";
+---
+
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/favicon" href="/favicon.png" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Paladins: Champions of the Realm</title>
+	</head>
+	<body>
+		<div class="primary-nav show-hide sticky">
+			<div class="center-wrapper">
+				<div
+					class="paladins-logo"
+					style="margin-left: 0px; opacity: 1;"
+				>
+					<img
+						src="/img/paladins-logo.png"
+						alt="Paladins Logo"
+					/>
+				</div>
+				<div class="menu-primary-nav-container">
+					<ul id="menu-primary-nav-1" class="menu">
+						<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-home menu-item-884">
+							<a href="#news">News</a>
+						</li>
+						<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-home menu-item-885">
+							<a href="#founderspack">Founder's Pack</a>
+						</li>
+						<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-home menu-item-50">
+							<a href="#champions">Champions</a>
+						</li>
+						<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-home menu-item-770">
+							<a href="#community">Community</a>
+						</li>
+					</ul>
+				</div>
+				<a class="sign-up-btn" href="#download">
+					<div class="button signup-btn">
+						<div class="button-arch bottom-arch"></div>
+						<div class="text btn-scale">Play Now</div>
+					</div>
+				</a>
+			</div>
+		</div>
+
+		<slot />
+
+		<footer class="hirez-footer" role="contentinfo">
+			<div class="center-wrapper">
+				<div class="row footer-top collapse no-margin">
+					<div class="columns small-12 medium-6">
+						<div class="play-container">
+							<a class="brand" href="index.html">
+								<img
+									src="/img/logo-small(1).png"
+									alt="598"
+								/>
+							</a>{" "}
+							<a class="play-now" href="#download">
+								Play The Beta Now
+							</a>
+						</div>
+					</div>
+					<div class="columns small-12 medium-6">
+						<ul class="social-stack">
+							<li>
+								<a
+									target="_blank"
+									class="social facebook"
+									href="http://facebook.com/paladinsgame"
+								></a>
+							</li>
+							<li>
+								<a
+									target="_blank"
+									class="social youtube"
+									href="http://youtube.com/paladinsgame"
+								></a>
+							</li>
+							<li>
+								<a
+									target="_blank"
+									class="social twitter"
+									href="http://twitter.com/paladinsgame"
+								></a>
+							</li>
+							<li>
+								<a
+									target="_blank"
+									class="social reddit"
+									href="http://reddit.com/r/paladins"
+								></a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+			<div class="center-wrapper">
+				<div class="row footer-bottom collapse no-margin">
+					<div class="columns small-12 medium-6">
+						<div class="copyright">
+							© 2017 Copyright Hi-Rez Studios, Inc. All rights reserved
+						</div>
+					</div>
+					
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>

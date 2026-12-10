@@ -1,0 +1,48 @@
+---
+import Layout from "../layouts/Layout.astro";
+import News from "../components/News.astro";
+import "../styles.css";
+import Community from "../components/Community.astro";
+import FoundersPack from "../components/FoundersPack.astro";
+import Champions from "../components/Champions.astro";
+---
+
+<Layout>
+    <main class="page-home" style="padding-top: 78px;">
+        <div id="showcase" class="section section-showcase">
+            <a href="#top"></a>
+            <div class="showcase-wrapper"></div>
+        </div>
+        <div id="logo" class="section section-logo">
+            <div class="center-wrapper">
+                <div class="logo-wrapper">
+                    <img
+                        class="logo"
+                        src="/img/Paladins_Localizations_EnglishBLK_500x223_BH.png"
+                        alt="Paladins Logo"
+                    />
+                    <a
+                        href="#download"
+                        class="platform-logo-container"
+                    >
+                        <i class="ion-social-windows"></i>
+                        <i class="ion-social-linux"></i>
+                        <i class="ion-social-apple"></i>
+                        <i class="ion-xbox"></i>
+                        <i class="ion-playstation"></i>
+                    </a>
+                </div>
+                <div class="background-wrapper">
+                    <img
+                        class="logo-background"
+                        src="/img/logo-background.png"
+                    />
+                </div>
+            </div>
+        </div>
+        <News />
+        <FoundersPack />
+        <Champions />
+        <Community />
+    </main>
+</Layout>
