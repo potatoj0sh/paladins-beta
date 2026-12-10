@@ -9,6 +9,7 @@
     local('Oswald-Light'),
     url("/fonts/OswaldLight.ttf") format('truetype')
 }
+
 @font-face {
   font-family: Oswald;
   font-style: normal;
@@ -17,6 +18,7 @@
     local('Oswald-Regular'),
     url("/fonts/OswaldRegular.ttf") format('truetype')
 }
+
 @font-face {
   font-family: Oswald;
   font-style: normal;
@@ -718,7 +720,7 @@ form :-ms-input-placeholder {
   /*border-bottom: 1px solid rgba(255, 255, 255, .08);
   transition: background .2s;*/
 
-  
+
 
 }
 
@@ -2364,7 +2366,7 @@ article.news-card.featured .title-wrapper h3 {
   display: block;
 }
 
-.section-champions .champions.desktop > .center-wrapper {
+.section-champions .champions.desktop>.center-wrapper {
   max-width: none;
   max-height: 1026px;
   position: relative;
@@ -2374,18 +2376,6 @@ article.news-card.featured .title-wrapper h3 {
   justify-content: flex-start;
 }
 
-/*.section-champions .champions.desktop .champion-card {
-  display: block;
-  width: 100%;
-  max-width: 1000px;
-  margin: 0;
-  padding-bottom: 2rem;
-  opacity: 1;
-  transform: none;
-  background: linear-gradient(90deg, rgba(6, 12, 22, .85) 0%, rgba(6, 12, 22, .6) 70%, transparent 100%);
-  padding-left: clamp(1.25rem, 5vw, 100px)
-}*/
-
 .section-champions .champions.desktop .champion-card {
   display: block;
   width: min(100%, 980px);
@@ -2393,7 +2383,7 @@ article.news-card.featured .title-wrapper h3 {
   margin: 0;
   padding-bottom: 2rem;
   opacity: 1;
-  background: linear-gradient(90deg, rgba(6, 12, 22, .85) 0%, rgba(6, 12, 22, .6) 70%, transparent 100%);
+  background: linear-gradient(90deg, rgba(6, 12, 22, .85) 0%, rgba(6, 12, 22, .6) 60%, transparent 100%);
   padding-left: clamp(1.25rem, 5vw, 100px);
   padding-top: 2rem;
   align-content: center;
@@ -2458,17 +2448,16 @@ article.news-card.featured .title-wrapper h3 {
   line-height: 2.8rem;
   text-transform: uppercase;
   margin: 0 0 0.5rem;
-  margin-left: 12px;
+  margin-left: 13px;
   font-style: italic;
   font-family: Oswald, sans-serif;
-  color: #48a3ac;
+  color: #00E0F5;
   font-weight: 600;
 }
 
 .section-champions .champions.desktop .champion-card .header .champion-meta h3 {
   font-size: 1.8rem;
   line-height: 2.2rem;
-  /*text-shadow: 2px 2px 0 rgba(0, 0, 0, .5);*/
   text-transform: uppercase;
   margin: 0 0 2rem;
   font-style: italic;
@@ -2490,12 +2479,11 @@ article.news-card.featured .title-wrapper h3 {
 
 .section-champions .champions.desktop .champion-card .abilities-title {
   margin: 0 0 1.5rem;
-  font-size: 2.2rem;
+  font-size: 4rem;
   line-height: 1.1;
   font-family: Oswald, sans-serif;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
   color: #fff;
 }
 
@@ -3357,6 +3345,3 @@ article.news-card.featured .title-wrapper h3 {
     justify-content: center
   }
 }
-
-
-
