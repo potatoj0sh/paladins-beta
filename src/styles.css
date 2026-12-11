@@ -2578,12 +2578,11 @@ article.news-card.featured .title-wrapper h3 {
   width: 1000px
 }
 
-@media screen and (min-width:40em) and (max-width:63.9375em) {
+/*@media screen and (min-width:40em) and (max-width:63.9375em) {
   .section-champions .champion-select-wrapper .swiper-container {
     height: 150px;
     width: 100%
-  }
-}
+  }*/
 
 .section-champions .champion-select-wrapper .champions-selection {
   margin-top: 1rem;
@@ -2614,12 +2613,12 @@ article.news-card.featured .title-wrapper h3 {
   transition: transform .5s, -webkit-transform .5s
 }
 
-@media screen and (min-width:40em) and (max-width:63.9375em) {
+/*@media screen and (min-width:40em) and (max-width:63.9375em) {
   .section-champions .champion-select-wrapper .champions-selection .slide a {
     width: 40px;
     height: 40px
   }
-}
+}*/
 
 .section-champions .champion-select-wrapper .champions-selection .slide a:hover {
   -webkit-transform: scale(1.1);
@@ -2804,11 +2803,6 @@ article.news-card.featured .title-wrapper h3 {
   height: 78px
 }
 
-@media screen and (max-width:58.125em) {
-  .primary-nav {
-    display: none
-  }
-}
 
 .primary-nav:after {
   content: "";
@@ -2930,16 +2924,6 @@ article.news-card.featured .title-wrapper h3 {
   text-decoration: none
 }
 
-@media screen and (min-width:0em) and (max-width:39.9375em) {
-
-  .primary-nav {
-    display: block !important
-  }
-
-  .primary-nav ul li a {
-    display: none
-  }
-}
 
 .hirez-footer {
   overflow: hidden;
@@ -3362,6 +3346,7 @@ article.news-card.featured .title-wrapper h3 {
     text-align: center;
     width: 100%;
     min-height: 0;
+    height: 550px;
     margin-top: -30rem;
     padding: 2rem 1.5rem 2.5rem;
     background: linear-gradient(to bottom,
@@ -3369,6 +3354,7 @@ article.news-card.featured .title-wrapper h3 {
         rgb(6 12 22 / .5) 35%,
         #060c16 8rem,
         #060c16 100%);
+    place-content: baseline;
   }
 
   .section-champions .champions.desktop .champion-card .header .champion-meta h1 {
@@ -3393,6 +3379,26 @@ article.news-card.featured .title-wrapper h3 {
   .section-champions .champions.desktop .champion-card .header .champion-meta h2 {
     margin-left: 0;
     text-shadow: 0px 4px 10px rgba(0, 0, 0, .75);
+  }
 
+  .champion-select-wrapper .champions-selection {
+    flex-wrap: nowrap;
+    justify-content: start !important;
+
+    height: 75px;
+    box-sizing: border-box;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+  }
+
+  .primary-nav {
+    display: block !important
+  }
+
+  .primary-nav ul li a {
+    display: none
   }
 }
