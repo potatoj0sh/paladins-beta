@@ -2324,14 +2324,6 @@ article.news-card.featured .title-wrapper h3 {
   left: 0
 }
 
-@media screen and (min-width:0em) and (max-width:39.9375em) {
-
-  .section-champions .champions.desktop,
-  .section-champions .champions.desktop .background video {
-    display: none
-  }
-}
-
 .section-champions .champions.desktop .background .champion-video {
   width: 100%;
   height: 100%;
@@ -3333,5 +3325,74 @@ article.news-card.featured .title-wrapper h3 {
     -webkit-box-pack: center;
     -ms-flex-pack: center;
     justify-content: center
+  }
+}
+
+@media (width < 750px) {
+  .section-champions .champions.desktop {
+    min-height: 0;
+  }
+
+  .section-champions .champions.desktop .background-video.background {
+    position: relative;
+    inset: auto;
+    height: 600px;
+  }
+
+  .section-champions .champions.desktop .background .champion-video {
+    object-position: right top;
+  }
+
+  .section-champions .champions.desktop .background-video.background::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(to bottom,
+        transparent 55%,
+        rgba(6, 12, 22, 255) 80%);
+  }
+
+  .section-champions .champions.desktop>.center-wrapper {
+    max-height: none;
+  }
+
+
+  .section-champions .champions.desktop .champion-card {
+    text-align: center;
+    width: 100%;
+    min-height: 0;
+    margin-top: -30rem;
+    padding: 2rem 1.5rem 2.5rem;
+    background: linear-gradient(to bottom,
+        rgba(6, 12, 22, 0) 0%,
+        rgb(6 12 22 / .5) 35%,
+        #060c16 8rem,
+        #060c16 100%);
+  }
+
+  .section-champions .champions.desktop .champion-card .header .champion-meta h1 {
+    font-size: clamp(3.4rem, 11vw, 5rem);
+    line-height: 1;
+  }
+
+  .section-champions .champions.desktop .champion-card .abilities-title {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+  }
+
+  .section-champions .champions.desktop .champion-card .single-ability {
+    padding: 1rem;
+  }
+
+  .champion-abilities {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    justify-content: center;
+  }
+
+  .section-champions .champions.desktop .champion-card .header .champion-meta h2 {
+    margin-left: 0;
+    text-shadow: 0px 4px 10px rgba(0, 0, 0, .75);
+
   }
 }
