@@ -1263,7 +1263,9 @@ article.news-card.featured .title-wrapper h3 {
 .page-home .section-news {
   background-color: #fff;
   padding-bottom: 18rem;
-  padding-top: 7rem
+  padding-top: 7rem;
+  border-bottom: 1px solid #21f3e9;
+  box-shadow: 0 -15px 40px -5px rgba(0, 0, 0, .65);
 }
 
 .page-home .section-news .center-wrapper {
@@ -1287,7 +1289,8 @@ article.news-card.featured .title-wrapper h3 {
 .page-home .section-news .section-title h2 {
   color: #989898;
   font-size: 2rem;
-  font-family: Roboto, sans-serif
+  font-family: Roboto, sans-serif;
+  text-transform: uppercase;
 }
 
 .page-home .section-news .blog-previews {
@@ -1563,7 +1566,8 @@ article.news-card.featured .title-wrapper h3 {
   text-align: center;
   padding: 5.5rem 0 0;
   text-shadow: 0 2px 2px #000;
-  color: #fff
+  color: #fff;
+  margin: 0;
 }
 
 @media screen and (min-width:0em) and (max-width:39.9375em) {
@@ -1969,7 +1973,8 @@ article.news-card.featured .title-wrapper h3 {
   float: left;
   padding-left: .9375rem;
   padding-right: .9375rem;
-  margin-left: 50%
+  margin-left: 50%;
+  margin-top: 25%;
 }
 
 .foundersPack-wrapper .center-wrapper .foundersBox:last-child:not(:first-child) {
@@ -2018,7 +2023,10 @@ article.news-card.featured .title-wrapper h3 {
   padding-right: 0;
   padding-left: 5.3rem;
   height: auto;
-  max-height: 810px
+  max-height: 810px;
+  border: 2px solid #dff7fb;
+  box-shadow: 0 0 30px rgba(0, 0, 0, .5);
+  background: rgba(0, 0, 0, .8);
 }
 
 .foundersPack-wrapper .center-wrapper .foundersBox .glass p {
@@ -2138,6 +2146,10 @@ article.news-card.featured .title-wrapper h3 {
   .foundersPack-wrapper .center-wrapper .foundersBox .glass .box p.subheader {
     font-size: 1.3rem
   }
+}
+
+.section-founderspack {
+  border-bottom: 1px solid #21f3e9;
 }
 
 .section-founderspack .platform-wrapper {
@@ -2287,8 +2299,9 @@ article.news-card.featured .title-wrapper h3 {
 
 .section-champions {
   position: relative;
-  margin-top: 1.5rem;
-  overflow: hidden
+  overflow: hidden;
+  border-bottom: 1px solid #21f3e9;
+  box-shadow: 0 -15px 40px -5px rgba(0, 0, 0, .65);
 }
 
 .section-champions .champions.desktop {
@@ -2923,6 +2936,7 @@ article.news-card.featured .title-wrapper h3 {
 .hirez-footer {
   overflow: hidden;
   background: #000;
+  border-top: .1rem solid #547a8c;
   padding-top: 19px
 }
 
