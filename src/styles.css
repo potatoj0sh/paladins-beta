@@ -28,6 +28,9 @@
     url("/fonts/OswaldBold.ttf") format('truetype')
 }
 
+html {
+  scroll-behavior: smooth;
+}
 
 .row.collapse>.columns {
   padding-left: 0;
@@ -2506,7 +2509,7 @@ article.news-card.featured .title-wrapper h3 {
 }
 
 .section-champions .champions.desktop .champion-card .single-ability {
-  padding: 2rem;
+  padding: 8px;
   margin: 0 0 1rem;
   justify-self: center;
   text-align: center;
@@ -2514,8 +2517,8 @@ article.news-card.featured .title-wrapper h3 {
 
 .section-champions .champions.desktop .champion-card .ability-icon {
   display: inline-block;
-  width: 61px;
-  height: 61px;
+  width: 100px;
+  height: 100px;
   border-radius: 10px;
   /*border: 2px solid #fff;
   margin-right: 2.5rem;*/
@@ -2898,6 +2901,8 @@ article.news-card.featured .title-wrapper h3 {
   font-style: italic;
   font-weight: 500
 }
+
+
 
 .primary-nav .center-wrapper .menu-primary-nav-container ul li a:hover {
   color: #017f8c;
@@ -3303,9 +3308,9 @@ article.news-card.featured .title-wrapper h3 {
     text-align: center
   }
 
-  /*.hirez-footer .copyright {
+  .hirez-footer .copyright {
     white-space: nowrap
-  }*/
+  }
 
   .hirez-footer .footer-bottom {
     text-align: center
@@ -3407,4 +3412,38 @@ article.news-card.featured .title-wrapper h3 {
   .primary-nav ul li a {
     display: none
   }
+}
+
+@media (width < 610px) {
+  .champion-abilities {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 0.75rem;
+  }
+
+  .section-champions .champions.desktop .champion-card .single-ability {
+    padding: 6px;
+    margin: 0;
+  }
+
+  .section-champions .champions.desktop .champion-card .ability-icon {
+    width: 54px;
+    height: 54px;
+
+  }
+
+  .section-champions .champions.desktop .champion-card .ability-info h5 {
+    font-size: 1.3rem;
+    line-height: 1.6rem;
+  }
+
+  .section-champions .champions.desktop .champion-card .ability-info p {
+    font-size: 1.2rem;
+    line-height: 1.5rem;
+  }
+}
+
+@media (width < 600px) {
+  .section-champions .champions.desktop .background .champion-video {
+        object-position: -550px;
+    }
 }
