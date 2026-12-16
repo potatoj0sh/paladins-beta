@@ -1933,372 +1933,184 @@ article.news-card.featured .title-wrapper h3 {
 }
 
 .foundersPack-wrapper {
+  align-content: center;
+  background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  height: auto;
-  min-height: 1086px;
-  position: relative
+  display: grid;
+  min-height: 600px;
+  overflow: hidden;
+  padding: 5rem 1.5rem;
+  position: relative;
 }
 
-.foundersPack-wrapper .art {
+.foundersPack-wrapper::before {
+  content: "";
   position: absolute;
-  top: 35px;
-  left: -260px;
-  width: 100%;
-  max-width: 885px;
-  z-index: 1
-}
-
-@media screen and (max-width:63.9375em) {
-  .foundersPack-wrapper .art {
-    display: none
-  }
-}
-
-.foundersPack-wrapper .art img {
-  width: 100%;
-  height: auto
+  inset: 0;
+  background: linear-gradient(180deg, rgba(6, 12, 22, .55) 0%, rgba(6, 12, 22, .85) 100%);
 }
 
 .foundersPack-wrapper .center-wrapper {
-  max-width: 1140px;
-  margin-left: auto;
-  margin-right: auto
-}
-
-.foundersPack-wrapper .center-wrapper::after,
-.foundersPack-wrapper .center-wrapper::before {
-  content: ' ';
-  display: table
-}
-
-.foundersPack-wrapper .center-wrapper .foundersBox {
-  width: 50%;
-  float: left;
-  padding-left: .9375rem;
-  padding-right: .9375rem;
-  margin-left: 50%;
-  margin-top: 25%;
-}
-
-.foundersPack-wrapper .center-wrapper .foundersBox:last-child:not(:first-child) {
-  float: right
-}
-
-@media screen and (min-width:0em) and (max-width:39.9375em) {
-  .foundersPack-wrapper .center-wrapper .foundersBox {
-    width: 100%;
-    float: left;
-    padding-left: .9375rem;
-    padding-right: .9375rem;
-    margin-left: 0
-  }
-
-  .foundersPack-wrapper .center-wrapper .foundersBox:last-child:not(:first-child) {
-    float: right
-  }
-
-  .foundersPack-wrapper .center-wrapper .foundersBox .glass {
-    padding-bottom: 3rem
-  }
-}
-
-@media screen and (min-width:40em) and (max-width:63.9375em) {
-  .foundersPack-wrapper .center-wrapper .foundersBox {
-    max-width: 1140px;
-    margin-right: auto;
-    width: 80%;
-    float: none;
-    margin-left: 9%
-  }
-
-  .foundersPack-wrapper .center-wrapper .foundersBox::after,
-  .foundersPack-wrapper .center-wrapper .foundersBox::before {
-    content: ' ';
-    display: table
-  }
-
-  .foundersPack-wrapper .center-wrapper .foundersBox::after {
-    clear: both
-  }
-}
-
-.foundersPack-wrapper .center-wrapper .foundersBox .glass {
-  padding-right: 0;
-  padding-left: 5.3rem;
-  height: auto;
-  max-height: 810px;
-  border: 2px solid #dff7fb;
-  box-shadow: 0 0 30px rgba(0, 0, 0, .5);
-  background: rgba(0, 0, 0, .8);
-}
-
-.foundersPack-wrapper .center-wrapper .foundersBox .glass p {
-  color: #fff;
-  text-align: left;
-  text-shadow: 0 0 10px #000;
-  letter-spacing: 1px
-}
-
-.foundersPack-wrapper .center-wrapper .foundersBox .glass p.founders {
-  font-size: 6rem;
-  padding-top: 2rem;
-  font-style: italic;
-  letter-spacing: 4px;
-  font-weight: 600;
-  margin-left: -53px;
-  text-align: center
-}
-
-@media screen and (min-width:0em) and (max-width:39.9375em) {
-  .foundersPack-wrapper .center-wrapper .foundersBox .glass p.founders {
-    font-size: 4rem;
-    margin-top: -18px;
-    line-height: 44px;
-    margin-right: 100px
-  }
-}
-
-@media screen and (min-width:40em) and (max-width:63.9375em) {
-  .foundersPack-wrapper .center-wrapper .foundersBox .glass p.founders {
-    font-size: 5rem
-  }
-}
-
-.foundersPack-wrapper .center-wrapper .foundersBox .glass p.limited {
-  font-family: "Source Sans Pro", sans-serif;
-  font-size: 32px;
-  padding: 36px 0 65px;
-  font-weight: 300;
-  text-align: center;
-  letter-spacing: 5px;
-  margin-left: -53px
-}
-
-@media screen and (min-width:0em) and (max-width:39.9375em) {
-  .foundersPack-wrapper .center-wrapper .foundersBox .glass p.limited {
-    padding: 0
-  }
-
-  .foundersPack-wrapper .center-wrapper .foundersBox .glass .box img {
-    display: none
-  }
-}
-
-.foundersPack-wrapper .center-wrapper .foundersBox .glass .box {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0 auto;
+  max-width: 1024px;
   position: relative;
-  font-weight: 600
+  width: 100%;
+  z-index: 1;
 }
 
-.foundersPack-wrapper .center-wrapper .foundersBox .glass .box p {
-  color: #fff;
-  padding: 0 1rem
+.foundersPack-wrapper .art {
+  left: -15rem;
+  pointer-events: none;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(48vw, 620px);
+  z-index: 2;
 }
 
-.foundersPack-wrapper .center-wrapper .foundersBox .glass .box p.header {
-  background-color: #7b65b0;
-  margin: 0;
-  border-top-left-radius: 8px;
-  text-transform: uppercase;
-  font-size: 30px;
-  padding: 10px 10px 10px 20px;
-  font-style: italic;
-  text-shadow: 2px 2px 0 #000;
-  font-family: Oswald, sans-serif;
-  letter-spacing: 2px;
-  font-weight: 500
-}
+@media (max-width: 1023px) {
+  .foundersPack-wrapper .center-wrapper {
+    justify-content: center;
+  }
 
-.foundersPack-wrapper .center-wrapper .foundersBox .glass .box p.subheader {
-  background-color: #665393;
-  margin: 0 0 4rem;
-  border-bottom-left-radius: 8px;
-  font-size: 1.5rem;
-  font-family: "Source Sans Pro", sans-serif;
-  text-shadow: 0 0 5px #000;
-  padding: 2px 13rem 2px 20px;
-  letter-spacing: 0;
-  font-weight: 300
-}
-
-@media screen and (min-width:64em) {
-  .foundersPack-wrapper .center-wrapper .foundersBox .glass .box p.subheader {
-    font-size: 1.25rem
+  .foundersPack-wrapper .art {
+    display: none;
   }
 }
 
-.foundersPack-wrapper .center-wrapper .foundersBox .glass .box img {
-  position: absolute;
-  z-index: 1;
-  right: 0;
-  top: -4.9rem
+.foundersPack-wrapper .foundersBox {
+  max-width: 760px;
+  position: relative;
+  width: 100%;
+  z-index: 0;
 }
 
-.foundersPack-wrapper .center-wrapper .foundersBox .glass .box img.one {
-  margin-right: -3%
+.foundersPack-wrapper .glass {
+  background: rgba(6, 12, 22, .86);
+  border: 1px solid rgba(223, 247, 251, .55);
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, .45);
+  padding: 2.5rem clamp(1.25rem, 4vw, 3rem) 3rem;
+  text-align: center;
 }
 
-.foundersPack-wrapper .center-wrapper .foundersBox .glass .box img.two {
-  margin-top: 4%
+.foundersPack-wrapper .founders-header {
+  margin-bottom: 2rem;
 }
 
-.foundersPack-wrapper .center-wrapper .foundersBox .glass .box img.four {
-  margin-top: 5%
+.foundersPack-wrapper .limited {
+  border: 1px solid rgba(223, 247, 251, .6);
+  border-radius: 999px;
+  color: #c2e3ee;
+  display: inline-block;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: .18em;
+  margin: 0 0 1rem;
+  padding: .4rem 1.2rem;
+  text-transform: uppercase;
 }
 
-@media screen and (min-width:40em) {
-  .foundersPack-wrapper .center-wrapper .foundersBox .glass .box p.subheader {
-    font-size: 1.3rem
+.foundersPack-wrapper .founders {
+  color: #fff;
+  text-transform: uppercase;
+  font-family: Oswald, sans-serif;
+  font-size: clamp(3.2rem, 7vw, 5.2rem);
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: .03em;
+  line-height: 1.1;
+  margin: 0;
+  text-shadow: 0 3px 0 rgba(0, 0, 0, .6);
+}
+
+.foundersPack-wrapper .benefits {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  text-align: left;
+}
+
+.foundersPack-wrapper .box {
+  align-items: center;
+  background: rgba(255, 255, 255, .05);
+  border: 1px solid rgba(223, 247, 251, .18);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  padding: 1.5rem 1.25rem;
+}
+
+.foundersPack-wrapper .benefit-image {
+  height: 80px;
+  object-fit: contain;
+  width: 100%;
+  max-width: 140px;
+}
+
+.foundersPack-wrapper .box-text {
+  width: 100%;
+}
+
+.foundersPack-wrapper .header {
+  color: #fff;
+  font-family: Oswald, sans-serif;
+  font-size: 1.6rem;
+  font-style: italic;
+  letter-spacing: .05em;
+  line-height: 1.2;
+  margin: 0;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.foundersPack-wrapper .subheader {
+  color: rgba(255, 255, 255, .78);
+  font-size: 1.3rem;
+  line-height: 1.5;
+  margin: .5rem 0 0;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .foundersPack-wrapper {
+    padding: 3.5rem 1rem;
+  }
+
+  .foundersPack-wrapper .glass {
+    padding: 2rem 1.25rem;
+  }
+
+  .foundersPack-wrapper .benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .foundersPack-wrapper .box {
+    align-items: center;
+    flex-direction: row;
+    gap: 1rem;
+    padding: 1rem;
+    text-align: left;
+  }
+
+  .foundersPack-wrapper .benefit-image {
+    flex: 0 0 88px;
+    height: 64px;
+    max-width: 88px;
+  }
+
+  .foundersPack-wrapper .header,
+  .foundersPack-wrapper .subheader {
+    text-align: left;
   }
 }
 
 .section-founderspack {
   border-bottom: 1px solid #21f3e9;
-}
-
-.section-founderspack .platform-wrapper {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  padding: 0 !important;
-  color: #fff
-}
-
-@media screen and (min-width:0em) and (max-width:39.9375em) {
-  .section-founderspack .platform-wrapper {
-    -webkit-box-orient: vertical;
-    -webkit-box-direction: normal;
-    -ms-flex-direction: column;
-    flex-direction: column;
-    -webkit-box-pack: center;
-    -ms-flex-pack: center;
-    justify-content: center;
-    -webkit-box-align: center;
-    -ms-flex-align: center;
-    align-items: center;
-    text-align: center
-  }
-}
-
-.section-founderspack .price-container {
-  width: 50%;
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-box-pack: center;
-  -ms-flex-pack: center;
-  justify-content: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
-  align-items: center;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-  -ms-flex-direction: column;
-  flex-direction: column
-}
-
-@media screen and (min-width:0em) and (max-width:39.9375em) {
-  .section-founderspack .price-container {
-    height: auto;
-    padding-top: 3rem;
-    width: 100%
-  }
-}
-
-.section-founderspack .price-container .price-off {
-  font-size: 3.5rem;
-  text-transform: uppercase;
-  text-align: center;
-  line-height: 1.4
-}
-
-.section-founderspack .price-container .price-off s {
-  padding-right: 10px
-}
-
-.section-founderspack .price-container .price {
-  margin: 2rem 0;
-  font-size: 6.5rem;
-  line-height: 6.5rem;
-  font-weight: 700
-}
-
-.section-founderspack .purchase-container {
-  width: 50%;
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-box-pack: center;
-  -ms-flex-pack: center;
-  justify-content: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
-  align-items: center;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-  -ms-flex-direction: column;
-  flex-direction: column;
-  background: #000;
-  padding: 32px
-}
-
-.section-founderspack .purchase-container a {
-  width: 100%;
-  border: 2px solid rgba(255, 255, 255, .5);
-  border-radius: 6px;
-  padding: 14px 7px;
-  text-align: center;
-  color: #fff;
-  text-transform: uppercase;
-  font-weight: 700;
-  font-size: 1.35rem;
-  -webkit-transition: -webkit-transform .25s ease-in-out;
-  transition: -webkit-transform .25s ease-in-out;
-  transition: transform .25s ease-in-out;
-  transition: transform .25s ease-in-out, -webkit-transform .25s ease-in-out
-}
-
-.section-founderspack .purchase-container a:not(:last-of-type) {
-  margin-bottom: 25px
-}
-
-.section-founderspack .purchase-container a i {
-  font-size: 2rem;
-  margin: 0 5px;
-  position: relative;
-  top: 2px
-}
-
-.section-founderspack .purchase-container a.pc-mac {
-  background-color: #7a5eb2
-}
-
-.section-founderspack .purchase-container a.playstation {
-  background-color: #122d93
-}
-
-.section-founderspack .purchase-container a.xbox {
-  background-color: #307c00
-}
-
-.section-founderspack .purchase-container a:hover {
-  text-decoration: none;
-  -webkit-transform: translateX(10px);
-  transform: translateX(10px)
-}
-
-.section-founderspack .purchase-container p {
-  font-weight: 100;
-  font-size: 1rem;
-  line-height: 1.4rem;
-  text-align: center !important;
-  margin: 14px 0 0
-}
-
-@media screen and (min-width:0em) and (max-width:39.9375em) {
-  .section-founderspack .purchase-container {
-    width: 100%
-  }
 }
 
 .section-champions {
@@ -2625,13 +2437,6 @@ article.news-card.featured .title-wrapper h3 {
   transition: transform .5s, -webkit-transform .5s
 }
 
-/*@media screen and (min-width:40em) and (max-width:63.9375em) {
-  .section-champions .champion-select-wrapper .champions-selection .slide a {
-    width: 40px;
-    height: 40px
-  }
-}*/
-
 .section-champions .champion-select-wrapper .champions-selection .slide a:hover {
   -webkit-transform: scale(1.1);
   transform: scale(1.1)
@@ -2956,12 +2761,21 @@ article.news-card.featured .title-wrapper h3 {
 }
 
 .hirez-footer .brand {
-  width: 120px;
+  align-items: center;
+  display: inline-flex;
   height: 46px;
-  display: inline-block;
+  justify-content: center;
+  left: auto;
   position: relative;
   top: auto;
-  left: auto
+  width: 120px
+}
+
+.hirez-footer .brand img {
+  display: block;
+  height: 100%;
+  object-fit: contain;
+  width: 100%
 }
 
 .hirez-footer .brand:hover {
@@ -3218,8 +3032,17 @@ article.news-card.featured .title-wrapper h3 {
 }
 
 .hirez-footer .footer-top {
+  align-items: center;
+  border-bottom: 2px solid #2e2e2e;
+  display: flex;
+  flex-wrap: wrap;
   height: auto;
-  border-bottom: 2px solid #2e2e2e
+  justify-content: space-between
+}
+
+.hirez-footer .footer-top::after,
+.hirez-footer .footer-top::before {
+  display: none
 }
 
 .hirez-footer .footer-mid {
@@ -3261,7 +3084,14 @@ article.news-card.featured .title-wrapper h3 {
     display: none
   }
 
+  .hirez-footer .footer-top {
+    row-gap: 1rem
+  }
+
   .play-container {
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
@@ -3395,7 +3225,7 @@ article.news-card.featured .title-wrapper h3 {
 
   .champion-select-wrapper .champions-selection {
     flex-flow: column;
-    height: 85px;
+    height: 90px;
     box-sizing: border-box;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
@@ -3443,12 +3273,180 @@ article.news-card.featured .title-wrapper h3 {
 
 @media (width < 550px) {
   .section-champions .champions.desktop .background .champion-video {
-        object-position: -535px;
-    }
+    object-position: -535px;
+  }
 }
 
 @media (width < 500px) {
   .section-champions .champions.desktop .background .champion-video {
-        object-position: -550px;
-    }
+    object-position: -550px;
+  }
+}
+
+
+/* Download section */
+.section-download {
+  background: #f5f7f8;
+}
+
+.downloadwrapper {
+  min-height: 560px;
+  padding: 0 1.5rem 6rem;
+}
+
+.downloadwrapper h1 {
+  color: #017f8c;
+  font-family: Oswald, sans-serif;
+  font-size: clamp(3.2rem, 7vw, 4.8rem);
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0;
+  padding-top: 6rem;
+  text-align: center;
+  text-shadow: 1px 4px 0 #ccc;
+  text-transform: uppercase;
+}
+
+.downloadwrapper .instructions-wrapper {
+  width: 100%;
+  max-width: 880px;
+  margin: 3rem auto 0;
+  padding: 2.5rem;
+  background: #fff;
+  border: 1px solid #e2e8ea;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(6, 12, 22, .08);
+}
+
+.downloadwrapper .download-subtitle {
+  margin: 0 0 2rem;
+  color: #6b7c80;
+  font-family: Oswald, sans-serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  letter-spacing: .08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.downloadwrapper .downloads-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.downloadwrapper .platform-card {
+  --card-accent: #017f8c;
+  align-items: center;
+  background: #fafbfc;
+  border: 1px solid #e2e8ea;
+  border-radius: 12px;
+  color: #1d2b30;
+  display: flex;
+  gap: 1.25rem;
+  min-height: 92px;
+  padding: 1.25rem 1.5rem;
+  text-decoration: none;
+  transition: background-color .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.downloadwrapper .platform-card:hover {
+  background: #fff;
+  border-color: var(--card-accent);
+  box-shadow: 0 8px 20px rgba(6, 12, 22, .1);
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.downloadwrapper .platform-card:focus-visible {
+  outline: 2px solid var(--card-accent);
+  outline-offset: 3px;
+}
+
+.downloadwrapper .platform-card__icon {
+  color: var(--card-accent);
+  flex: 0 0 auto;
+  font-size: 2.8rem;
+  line-height: 1;
+}
+
+.downloadwrapper .platform-card__text {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+}
+
+.downloadwrapper .platform-card__name {
+  font-family: Oswald, sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.downloadwrapper .platform-card__detail {
+  color: #7a8b8f;
+  font-size: 1.2rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.downloadwrapper .platform-card--epic {
+  --card-accent: #2a2d33;
+  background: linear-gradient(135deg, #fff 0%, #f3f4f6 100%);
+}
+
+.downloadwrapper .platform-card--steam {
+  --card-accent: #1b2838;
+}
+
+.downloadwrapper .platform-card--xbox {
+  --card-accent: #107c0f;
+}
+
+.downloadwrapper .platform-card--playstation {
+  --card-accent: #003787;
+}
+
+@media (max-width: 640px) {
+  .downloadwrapper {
+    min-height: 0;
+    padding: 0 1rem 4rem;
+  }
+
+  .downloadwrapper h1 {
+    padding-top: 4rem;
+  }
+
+  .downloadwrapper .instructions-wrapper {
+    margin-top: 2rem;
+    padding: 1.5rem;
+  }
+
+  .downloadwrapper .downloads-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .downloadwrapper .platform-card {
+    min-height: 80px;
+    padding: 1rem 1.25rem;
+  }
+
+  .downloadwrapper .platform-card__icon {
+    font-size: 2.4rem;
+  }
+}
+
+.cib--epic-games {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  --svg: url("data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox='0 0 32 32'%3E%3Cpath fill='black' d='M4.719 0C2.886 0 2.214.677 2.214 2.505v22.083q.002.313.027.579c.047.401.047.792.421 1.229c.036.052.412.328.412.328c.203.099.343.172.572.265l11.115 4.656c.573.261.819.371 1.235.355h.005c.421.016.667-.093 1.24-.355l11.109-4.656c.235-.093.369-.167.577-.265c0 0 .376-.287.412-.328c.375-.437.375-.828.421-1.229q.025-.266.027-.573V2.506c0-1.828-.677-2.505-2.505-2.505zm17.808 4.145h.905c1.511 0 2.251.735 2.251 2.267v2.505H23.85V6.51c0-.489-.224-.713-.699-.713h-.312c-.489 0-.713.224-.713.713v7.749c0 .489.224.713.713.713h.349c.468 0 .692-.224.692-.713v-2.771h1.833v2.86c0 1.525-.749 2.276-2.265 2.276h-.921c-1.521 0-2.267-.756-2.267-2.276V6.425c0-1.525.745-2.281 2.267-2.281zm-16.251.106h4.151v1.703H8.14v3.468h2.204v1.699H8.14v3.697h2.319v1.704H6.276zm5.088 0h2.928c1.515 0 2.265.755 2.265 2.28v3.261c0 1.525-.751 2.276-2.265 2.276h-1.057v4.453h-1.871zm6.037 0h1.864v12.271h-1.864zm-4.172 1.65v4.52H14c.469 0 .693-.228.693-.719V6.619c0-.489-.224-.719-.693-.719zM8.088 19.437h.276l.063.011h.1l.052.016h.052l.047.015l.052.011l.041.011l.093.021l.053.015l.036.011l.041.016l.052.016l.036.015l.053.021l.047.021l.041.025l.047.021l.036.025l.053.027l.041.025l.041.021l.041.031l.043.027l.036.031l.125.095l-.032.041l-.036.036l-.032.037l-.036.041l-.025.036l-.032.037l-.036.036l-.032.041l-.025.036l-.037.043l-.031.036l-.036.041l-.032.037l-.025.041l-.037.036l-.031.043l-.036.036l-.032.036l-.036-.025l-.041-.037l-.043-.025l-.077-.052l-.047-.027l-.043-.025l-.047-.027l-.036-.021l-.041-.02l-.084-.032l-.052-.009l-.041-.011l-.047-.011l-.053-.011l-.052-.005h-.052l-.061-.011h-.1l-.052.005h-.052l-.052.016l-.041.011l-.047.016l-.047.009l-.043.021l-.052.021l-.072.052l-.043.025l-.036.032l-.036.025l-.037.032l-.025.036l-.043.036l-.052.073l-.025.041l-.021.047l-.025.037l-.027.047l-.016.047l-.02.041l-.016.052l-.005.052l-.015.048l-.011.052v.052l-.005.052v.12l.005.052v.041l.005.052l.009.047l.016.041l.005.053l.016.041l.015.036l.021.052l.027.052l.02.037l.052.083l.032.041l.025.037l.043.031l.025.036l.036.032l.084.063l.036.02l.041.027l.048.021l.052.02l.036.021l.104.031l.047.005l.052.016l.052.005h.224l.063-.005h.047l.053-.021l.052-.005l.052-.015l.041-.011l.047-.021l.041-.02l.047-.021l.032-.021l.041-.025v-.464h-.735v-.744h1.661v1.667l-.036.025l-.036.031l-.037.027l-.041.031l-.041.021l-.036.032l-.084.052l-.052.025l-.083.052l-.053.021l-.041.02l-.047.021l-.104.041l-.041.021l-.095.031l-.047.011l-.047.016l-.052.016l-.041.009l-.156.032l-.048.005l-.104.011l-.057.005l-.052.004l-.057.005h-.26l-.052-.009h-.052l-.052-.011h-.047l-.052-.016l-.152-.031l-.041-.016l-.047-.005l-.052-.021l-.095-.031l-.093-.041l-.052-.021l-.036-.021l-.052-.02l-.037-.032l-.052-.02l-.031-.027l-.041-.025l-.084-.063l-.041-.027l-.032-.031l-.041-.032l-.068-.067l-.036-.032l-.031-.036l-.037-.037l-.025-.041l-.032-.031l-.025-.043l-.032-.041l-.025-.036l-.027-.041l-.025-.048l-.021-.041l-.021-.047l-.02-.041l-.041-.095l-.016-.036l-.021-.047l-.011-.047l-.009-.041l-.011-.052l-.016-.048l-.011-.052l-.005-.041l-.009-.052l-.011-.093l-.011-.104v-.276l.011-.053v-.052l.016-.052v-.052l.015-.047l.016-.052l.021-.093l.015-.052l.016-.047l.063-.141l.02-.041l.021-.047l.027-.048l.02-.041l.027-.036l.052-.084l.031-.041l.032-.036l.025-.041l.068-.068l.031-.037l.037-.036l.031-.036l.043-.032l.072-.063l.041-.031l.043-.027l.036-.031l.041-.027l.043-.02l.047-.027l.052-.025l.036-.027l.052-.02l.047-.021l.047-.025l.043-.011l.052-.016l.041-.021l.047-.009l.047-.016l.052-.011l.043-.016l.052-.011h.052l.047-.015h.052L8 19.444h.047zm15.985.011h.276l.063.011h.099l.052.015h.057l.052.016l.093.021l.052.011l.047.009l.053.016l.047.016l.041.011l.047.015l.052.016l.041.021l.052.02l.048.021l.047.027l.036.02l.047.027l.047.02l.043.027l.047.031l.036.027l.084.063l.041.025l-.032.041l-.025.043l-.031.036l-.032.041l-.025.047l-.027.043l-.031.036l-.032.041l-.025.043l-.032.041l-.025.036l-.032.041l-.025.048l-.032.041l-.031.036l-.032.041l-.025.043l-.041-.032l-.048-.025l-.036-.027l-.041-.025l-.047-.021l-.043-.027l-.047-.02l-.036-.021l-.052-.02l-.037-.021l-.041-.016l-.093-.031l-.104-.032l-.156-.031l-.052-.005l-.095-.011h-.109l-.057.011l-.052.011l-.047.011l-.041.02l-.037.021l-.041.036l-.031.047l-.021.048v.124l.027.057l.02.032l.032.031l.052.027l.041.025l.047.021l.052.02l.068.016l.036.016l.043.011l.052.011l.041.015l.047.011l.057.016l.052.016l.057.015l.057.011l.047.016l.057.015l.052.011l.047.011l.157.047l.041.016l.052.016l.047.02l.052.027l.104.041l.047.027l.084.052l.077.057l.048.031l.036.036l.036.043l.037.036l.025.036l.037.052l.025.037l.021.052l.02.031l.016.052l.016.043l.011.047l.02.104l.005.052l.005.047v.125l-.005.057l-.011.104l-.011.052l-.015.047l-.011.052l-.016.052l-.015.047l-.021.037l-.021.047l-.025.041l-.032.037l-.052.083l-.063.073l-.036.025l-.041.037l-.032.031l-.041.031l-.041.021l-.041.032l-.048.025l-.093.047l-.052.021l-.047.02l-.052.016l-.047.016l-.043.011l-.104.02l-.036.011l-.052.011h-.052l-.047.011h-.052l-.052.011h-.371l-.156-.016l-.052-.011l-.047-.005l-.104-.02l-.057-.011l-.047-.011l-.052-.016l-.053-.011l-.047-.015l-.052-.016l-.052-.021l-.041-.015l-.052-.016l-.052-.021l-.037-.02l-.052-.016l-.041-.027l-.052-.02l-.041-.027l-.037-.025l-.052-.027l-.036-.02l-.041-.032l-.041-.025l-.043-.032l-.036-.031l-.041-.032l-.037-.025l-.041-.037l.032-.041l.036-.036l.031-.037l.037-.041l.025-.036l.032-.041l.036-.037l.031-.036l.037-.041l.025-.037l.037-.036l.031-.041l.032-.037l.036-.041l.025-.036l.037-.037l.036-.041l.036.032l.048.031l.036.031l.052.027l.036.027l.047.031l.043.027l.047.02l.036.027l.047.015l.052.021l.043.021l.047.015l.041.021l.052.016l.047.015l.052.016l.052.005l.048.016l.052.005h.057l.047.015h.281l.047-.009l.052-.011l.036-.005l.043-.016l.036-.02l.047-.032l.027-.036l.02-.041l.016-.048v-.12l-.021-.047l-.025-.041l-.032-.031l-.047-.032l-.036-.015l-.047-.021l-.052-.021l-.057-.025l-.037-.011l-.041-.011l-.052-.016l-.036-.009l-.052-.016l-.052-.005l-.053-.021l-.052-.005l-.057-.015l-.047-.011l-.052-.016l-.052-.011l-.052-.015l-.047-.016l-.052-.011l-.041-.016l-.095-.031l-.052-.021l-.052-.015l-.104-.043l-.047-.025l-.052-.027l-.036-.025l-.048-.027l-.036-.025l-.047-.027l-.068-.068l-.036-.031l-.063-.073l-.027-.036l-.02-.036l-.032-.048l-.015-.036l-.048-.125l-.009-.052l-.011-.047v-.047l-.011-.052v-.213l.011-.104l.011-.043l.009-.047l.016-.041l.011-.052l.021-.036l.02-.053l.021-.041l.02-.052l.027-.036l.036-.041l.027-.043l.041-.036l.031-.036l.032-.043l.047-.036l.032-.027l.041-.031l.083-.052l.047-.027l.095-.047l.041-.015l.047-.016l.052-.021l.052-.015l.037-.011l.047-.011l.041-.011l.047-.011l.052-.011l.104-.009l.048-.005zm-12.318.036h.943l.043.095l.02.041l.016.052l.021.047l.015.041l.027.047l.031.095l.027.047l.041.093l.011.041l.083.188l.016.047l.021.043l.025.047l.011.047l.027.052l.009.047l.048.093l.02.037l.021.052l.016.052l.015.036l.027.052l.016.043l.02.052l.016.036l.021.052l.047.093l.015.047l.011.048l.021.047l.025.041l.021.052l.021.047l.015.041l.043.095l.015.047l.021.047l.016.047l.02.041l.027.048l.02.047l.021.041l.011.052l.041.093l.021.043l.015.047l.043.093l.025.052l.011.041l.027.053l.009.036l.021.052l.027.052l.02.036l.016.052l.021.043l.015.052l.027.036l.031.104l.021.037l.02.052l.027.041l.021.052l.009.047l.016.041l.021.047l.025.043h-1.041l-.025-.043l-.016-.047l-.021-.047l-.02-.052l-.011-.041l-.043-.093l-.015-.043l-.041-.093l-.016-.041l-.021-.052l-.031-.095l-.021-.041h-1.448l-.02.047l-.016.043l-.021.052l-.02.047l-.011.041l-.021.052l-.02.041l-.016.047l-.021.043l-.02.052l-.016.036l-.021.052l-.015.052l-.021.037l-.016.052h-1.031l.015-.048l.043-.093l.015-.052l.016-.041l.027-.047l.02-.047l.021-.043l.011-.047l.02-.052l.027-.041l.02-.047l.032-.095l.047-.093l.016-.047l.02-.041l.016-.048l.063-.14l.021-.052l.015-.041l.016-.047l.027-.043l.02-.052l.016-.047l.016-.041l.02-.052l.027-.037l.016-.052l.02-.041l.016-.047l.021-.052l.025-.041l.016-.052l.02-.037l.016-.052l.021-.052l.02-.036l.021-.052l.016-.043l.02-.052l.016-.036l.027-.052l.02-.052l.021-.041l.011-.047l.02-.048l.027-.047l.02-.041l.011-.052l.021-.047l.021-.043l.041-.093l.015-.041l.043-.104l.02-.037l.021-.052l.016-.041l.015-.052l.021-.047l.027-.041l.02-.052l.016-.037l.016-.052l.02-.041l.027-.047l.016-.052l.015-.043l.021-.052l.02-.036l.027-.052l.016-.052l.015-.036l.021-.052zm2.928.027h1.031l.032.041l.052.084l.025.047l.027.036l.025.047l.027.041l.025.048l.027.041l.025.036l.027.047l.025.043l.037.041l.015.041l.032.047l.025.043l.032.036l.021.047l.025.041l.032.043l.015.041l.037.047l.077.125l.021.041l.031.041l.027.041l.025.048l.079.124l.025.048l.027.041l.031-.041l.021-.053l.031-.036l.027-.047l.025-.036l.021-.052l.036-.037l.027-.047l.021-.036l.025-.043l.032-.047l.025-.036l.027-.052l.025-.036l.032-.048l.02-.036l.027-.052l.025-.031l.027-.043l.031-.052l.027-.036l.02-.047l.032-.037l.025-.052l.027-.031l.031-.041l.027-.052l.025-.037l.027-.047l.025-.036l.027-.052l.031-.037l.021-.047l.027-.036h1.047v3.719h-.98V21.04l-.025.037l-.032.052l-.025.031l-.032.041l-.02.052l-.032.037l-.025.036l-.032.052l-.052.073l-.031.041l-.027.052l-.031.037l-.027.036l-.02.052l-.032.036l-.025.037l-.032.052l-.025.036l-.032.041l-.025.047l-.021.037l-.031.041l-.027.047l-.031.036l-.032.043l-.02.041l-.027.047l-.031.037l-.032.041l-.02.052l-.037.031l-.02.041l-.032.053l-.025.036H16.6l-.031-.047l-.027-.043l-.025-.047l-.027-.036l-.031-.047l-.027-.041l-.031-.043l-.027-.041l-.025-.047l-.027-.036l-.036-.048l-.021-.041l-.031-.047l-.027-.036l-.025-.047l-.032-.043l-.025-.052l-.032-.036l-.025-.047l-.027-.043l-.025-.047l-.032-.036l-.025-.047l-.032-.041l-.02-.043l-.032-.041l-.025-.047l-.032-.036l-.025-.048l-.032-.041l-.02-.047l-.037-.036l-.02-.048l-.032-.041v2.193h-.963v-3.683zm4.624 0h2.933v.839h-1.959v.599h1.76v.792h-1.76v.635h1.984v.844h-2.953v-3.677zm-7.094 1.14l-.016.047l-.015.043l-.021.052l-.021.047l-.015.047l-.043.093l-.02.052l-.016.043l-.016.052l-.02.036l-.016.052l-.021.052l-.02.037l-.016.052l-.02.041l-.016.052l-.027.047l-.011.041l-.02.052l-.021.048l-.016.041l-.02.052h.859l-.02-.052l-.016-.047l-.041-.095l-.016-.047l-.021-.041l-.015-.052l-.021-.047l-.016-.047l-.02-.043l-.016-.047l-.021-.052l-.015-.041l-.043-.093l-.009-.048l-.021-.047l-.021-.052l-.015-.036l-.043-.104l-.015-.047zm-1.53 6.964h10.681l-5.452 1.797z'%2F%3E%3C%2Fsvg%3E");
+  background-color: currentColor;
+  -webkit-mask-image: var(--svg);
+  mask-image: var(--svg);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
 }

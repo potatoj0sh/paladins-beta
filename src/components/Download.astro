@@ -1,0 +1,69 @@
+---
+const platforms = [
+    {
+        name: "Steam",
+        detail: "PC",
+        href: "https://store.steampowered.com/app/444090/",
+        iconClass: "ion-steam",
+        variant: "steam",
+    },
+    {
+        name: "Epic Games",
+        detail: "PC",
+        href: "https://store.epicgames.com/p/paladins",
+        iconClass: "cib--epic-games",
+        variant: "epic",
+    },
+    {
+        name: "Xbox",
+        detail: "Console",
+        href: "https://www.xbox.com/games/store/paladins/c4pz0v39gxn2",
+        iconClass: "ion-xbox",
+        variant: "xbox",
+    },
+    {
+        name: "PlayStation",
+        detail: "Console",
+        href: "https://store.playstation.com/product/UP0334-CUSA04414_00-PALADINSXXXXXXXX",
+        iconClass: "ion-playstation",
+        variant: "playstation",
+    },
+];
+---
+
+<div id="download" class="section section-download">
+    <div class="downloadwrapper">
+        <h1>Download</h1>
+
+        <div class="instructions-wrapper">
+            <h2 class="download-subtitle">Choose your platform</h2>
+
+            <div class="downloads-grid">
+                {
+                    platforms.map((platform) => (
+                        <a
+                            class={`platform-card platform-card--${platform.variant}`}
+                            href={platform.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`Download Paladins on ${platform.name}`}
+                        >
+                            <span
+                                class={`platform-card__icon ${platform.iconClass}`}
+                                aria-hidden="true"
+                            ></span>
+                            <span class="platform-card__text">
+                                <span class="platform-card__name">
+                                    {platform.name}
+                                </span>
+                                <span class="platform-card__detail">
+                                    {platform.detail}
+                                </span>
+                            </span>
+                        </a>
+                    ))
+                }
+            </div>
+        </div>
+    </div>
+</div>
