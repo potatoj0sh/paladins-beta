@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paladins-beta.potatojosh.workers.dev/sitemap-index.xml
