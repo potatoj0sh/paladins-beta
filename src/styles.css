@@ -1294,6 +1294,7 @@ article.news-card.featured .title-wrapper h3 {
   font-size: 2rem;
   font-family: Roboto, sans-serif;
   text-transform: uppercase;
+  font-weight: 900;
 }
 
 .page-home .section-news .blog-previews {
@@ -2376,7 +2377,7 @@ article.news-card.featured .title-wrapper h3 {
   margin: 0;
   padding-bottom: 2rem;
   opacity: 1;
-  background: linear-gradient(90deg, rgba(6, 12, 22, .85) 0%, rgba(6, 12, 22, .6) 60%, transparent 100%);
+  background: linear-gradient(90deg, rgba(6, 12, 22, .85) 0%, rgba(6, 12, 22, .4) 40%, transparent 100%);
   padding-left: clamp(1.25rem, 5vw, 100px);
   padding-top: 2rem;
   align-content: center;
