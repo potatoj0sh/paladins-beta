@@ -1938,7 +1938,7 @@ article.news-card.featured .title-wrapper h3 {
   background-repeat: no-repeat;
   background-size: cover;
   display: grid;
-  min-height: 600px;
+  min-height: 750px;
   overflow: hidden;
   padding: 5rem 1.5rem;
   position: relative;
@@ -3290,7 +3290,7 @@ article.news-card.featured .title-wrapper h3 {
 }
 
 .downloadwrapper {
-  min-height: 560px;
+  min-height: 600px;
   padding: 0 1.5rem 6rem;
 }
 
