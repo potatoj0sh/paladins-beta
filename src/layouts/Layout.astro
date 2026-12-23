@@ -13,7 +13,9 @@ const {
 	image = "/img/paladins-header_v3_2.jpg",
 } = Astro.props;
 
-const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site) : Astro.url;
+const canonicalURL = Astro.site
+	? new URL(Astro.url.pathname, Astro.site)
+	: Astro.url;
 ---
 
 <!doctype html>
@@ -28,15 +30,24 @@ const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site) : Astr
 		<meta name="robots" content="index,follow" />
 		<title>{title}</title>
 		<meta property="og:type" content="website" />
-		<meta property="og:site_name" content="Paladins: Champions of the Realm" />
+		<meta
+			property="og:site_name"
+			content="Paladins: Champions of the Realm"
+		/>
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
 		<meta property="og:url" content={canonicalURL} />
-		<meta property="og:image" content={Astro.site ? new URL(image, Astro.site) : image} />
+		<meta
+			property="og:image"
+			content={Astro.site ? new URL(image, Astro.site) : image}
+		/>
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:title" content={title} />
 		<meta name="twitter:description" content={description} />
-		<meta name="twitter:image" content={Astro.site ? new URL(image, Astro.site) : image} />
+		<meta
+			name="twitter:image"
+			content={Astro.site ? new URL(image, Astro.site) : image}
+		/>
 	</head>
 	<body>
 		<div class="primary-nav show-hide sticky">
@@ -45,10 +56,7 @@ const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site) : Astr
 					class="paladins-logo"
 					style="margin-left: 0px; opacity: 1;"
 				>
-					<img
-						src="/img/paladins-logo.png"
-						alt="Paladins Logo"
-					/>
+					<img src="/img/paladins-logo.png" alt="Paladins Logo" />
 				</div>
 				<div class="menu-primary-nav-container">
 					<ul id="menu-primary-nav-1" class="menu">
@@ -83,10 +91,10 @@ const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site) : Astr
 					<div class="columns small-12 medium-6">
 						<div class="play-container">
 							<a class="brand" href="#">
-								<img
-									src="/img/logo-small(1).png"
-									alt="598"
-								/>
+								<img src="/img/logo-small(1).png" alt="598" />
+							</a>
+							<a class="play-now" href="#download">
+								Play Now
 							</a>
 						</div>
 					</div>
@@ -126,15 +134,250 @@ const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site) : Astr
 			</div>
 
 			<div class="center-wrapper">
+				<div class="row footer-mid collapse no-margin">
+					<div class="columns small-12 medium-9 footer-sub-nav">
+						<div class="footer-nav">
+							<ul id="menu-footer-nav" class="menu">
+								<li
+									id="nav-menu-item-234"
+									class="main-menu-item menu-item-even menu-item-depth-0 menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children"
+								>
+									<a
+										href="http:///"
+										class="menu-link main-menu-link"
+									>
+										Game Info
+									</a>
+									<ul class="sub-menu menu-odd menu-depth-1">
+										<li
+											id="nav-menu-item-245"
+											class="sub-menu-item menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item"
+										>
+											<a
+												href="#founderspack"
+												class="menu-link sub-menu-link"
+											>
+												Founder’s Pack
+											</a>
+										</li>
+									</ul>
+								</li>
+								<li
+									id="nav-menu-item-238"
+									class="main-menu-item menu-item-even menu-item-depth-0 menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children"
+								>
+									<a
+										href="http:///"
+										class="menu-link main-menu-link"
+									>
+										Community
+									</a>
+									<ul class="sub-menu menu-odd menu-depth-1">
+										<li
+											id="nav-menu-item-232"
+											class="sub-menu-item menu-item-odd menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page"
+										>
+											<a
+												href="https://my.hirezstudios.com/"
+												class="menu-link sub-menu-link"
+											>
+												My Account
+											</a>
+										</li>
+										<li
+											id="nav-menu-item-239"
+											class="sub-menu-item menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom"
+										>
+											<a
+												href="https://discord.gg/paladinsgame"
+												class="menu-link sub-menu-link"
+											>
+												Discord
+											</a>
+										</li>
+									</ul>
+								</li>
+								<li
+									id="nav-menu-item-235"
+									class="main-menu-item menu-item-even menu-item-depth-0 menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children"
+								>
+									<a
+										href="http:///"
+										class="menu-link main-menu-link"
+									>
+										Support
+									</a>
+									<ul class="sub-menu menu-odd menu-depth-1">
+										<li
+											id="nav-menu-item-236"
+											class="sub-menu-item menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom"
+										>
+											<a
+												href="https://support.hirezstudios.com/"
+												class="menu-link sub-menu-link"
+											>
+												Home
+											</a>
+										</li>
+										<li
+											id="nav-menu-item-256"
+											class="sub-menu-item menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom"
+										>
+											<a
+												href="http://paladins.uservoice.com/"
+												class="menu-link sub-menu-link"
+											>
+												Feedback
+											</a>
+										</li>
+									</ul>
+								</li>
+								<li
+									id="nav-menu-item-240"
+									class="main-menu-item menu-item-even menu-item-depth-0 menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children"
+								>
+									<a
+										href="http:///"
+										class="menu-link main-menu-link"
+									>
+										Hi-Rez Studios
+									</a>
+									<ul class="sub-menu menu-odd menu-depth-1">
+										<li
+											id="nav-menu-item-241"
+											class="sub-menu-item menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom"
+										>
+											<a
+												href="http://www.hirezstudios.com/"
+												class="menu-link sub-menu-link"
+											>
+												Explore Games
+											</a>
+										</li>
+										<li
+											id="nav-menu-item-242"
+											class="sub-menu-item menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom"
+										>
+											<a
+												href="https://hirezstudios.applytojob.com/apply/"
+												class="menu-link sub-menu-link"
+											>
+												Careers
+											</a>
+										</li>
+										<li
+											id="nav-menu-item-243"
+											class="sub-menu-item menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom"
+										>
+											<a
+												href="https://support.hirezstudios.com/"
+												class="menu-link sub-menu-link"
+											>
+												Contact Us
+											</a>
+										</li>
+										<li
+											id="nav-menu-item-244"
+											class="sub-menu-item menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom"
+										>
+											<a
+												href="https://www.hirezstudios.com/about"
+												class="menu-link sub-menu-link"
+											>
+												About Us
+											</a>
+										</li>
+									</ul>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="columns small-12 medium-3 studio-game-info">
+						<a
+							class="hirez-brand"
+							href="http://www.hirezstudios.com/"
+						></a>
+						<div class="esrb-rating-wrapper">
+							<a
+								class="esrb-rating teen"
+								href="http://www.esrb.org/ratings/ratings_guide.jsp"
+							></a>
+							<ul class="esrb-desc">
+								<li>Violence</li>
+								<li>Blood</li>
+								<li>Suggestive Themes</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="center-wrapper">
 				<div class="row footer-bottom collapse no-margin">
 					<div class="columns small-12 medium-6">
 						<div class="copyright">
-							© 2017 Copyright Hi-Rez Studios, Inc. All rights reserved
+							© 2017 Copyright Hi-Rez Studios, Inc. All rights
+							reserved
 						</div>
 					</div>
-					
+					<div class="columns small-12 medium-6">
+						<div class="footer-req-nav">
+							<ul id="menu-legal-menu" class="menu">
+								<li
+									id="nav-menu-item-250"
+									class="main-menu-item menu-item-even menu-item-depth-0 menu-item menu-item-type-custom menu-item-object-custom"
+								>
+									<a
+										target="_blank"
+										href="https://www.hirezstudios.com/legal"
+										class="menu-link main-menu-link"
+									>
+										Legal
+									</a>
+								</li>
+								<li
+									id="nav-menu-item-251"
+									class="main-menu-item menu-item-even menu-item-depth-0 menu-item menu-item-type-custom menu-item-object-custom"
+								>
+									<a
+										target="_blank"
+										href="https://webcdn.hirezstudios.com/hirez-studios/legal/Paladins-End-User-License-Agreement-2016-10-21.pdf"
+										class="menu-link main-menu-link"
+									>
+										Privacy Policy
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
 				</div>
+			</div>
+
+			<div class="disclaimer-fan">
+				<p>
+					This is an unofficial fan project created to preserve and
+					archive the Paladins website. It is maintained by
+					potatojosh and is not affiliated with, endorsed by, or
+					connected to Hi-Rez Studios. All trademarks and copyrights
+					remain the property of their respective owners.
+				</p>
 			</div>
 		</footer>
 	</body>
 </html>
+
+<style>
+	.disclaimer-fan {
+		margin-top: 1rem;
+		border-top: 2px solid #2e2e2e;
+		justify-self: center;
+		text-align: center;
+		padding-bottom: 20px;
+		width: 100%;
+		max-width: 1024px;
+	}
+
+	.disclaimer-fan p {
+		color: #494949;
+		font-size: 12px;
+	}
+</style>
